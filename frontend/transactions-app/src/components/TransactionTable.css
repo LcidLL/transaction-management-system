@@ -1,0 +1,42 @@
+.table-container {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-secondary);
+  box-shadow: var(--shadow);
+}
+
+.transaction-table thead {
+  background-color: var(--table-header-bg);
+}
+
+.transaction-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.transaction-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.transaction-table tbody tr:hover {
+  background-color: var(--hover-bg);
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.9em;
+  font-weight: 500;
+  display: inline-block;
+}

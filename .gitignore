@@ -1,0 +1,26 @@
+# Backend
+backend/transactions_api/log/*
+backend/transactions_api/tmp/*
+backend/transactions_api/.bundle
+backend/transactions_api/db/*.sqlite3
+backend/transactions_api/db/*.sqlite3-*
+backend/transactions_api/storage/*
+backend/transactions_api/node_modules/
+
+# Frontend
+frontend/transactions-app/node_modules/
+frontend/transactions-app/build/
+frontend/transactions-app/.env.local
+frontend/transactions-app/.env.development.local
+frontend/transactions-app/.env.test.local
+frontend/transactions-app/.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+.env
